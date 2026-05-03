@@ -37,9 +37,9 @@ mvn exec:java
 
 ## Output
 ## What it demonstrates
-- Connecting to Ethereum node via web3j `HttpService`
+- Connecting to Ethereum node via web3j HttpService
 - Generating EC keypairs for new wallets
-- Reading on-chain balance using `ethGetBalance`
-- Sending signed ETH transfers using `Transfer.sendFunds`
+- Reading on-chain balance using ethGetBalance
+- Sending signed ETH transfers using Transfer.sendFunds
 - Reading transaction receipts (hash, block number, gas used)
-- Secure private key management using `.env`
+- Secure private key management using .env
